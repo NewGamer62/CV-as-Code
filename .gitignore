@@ -9,6 +9,7 @@ venv/
 
 # Typst & Build outputs
 data/cv_computed*.json
+candidatures/**/cv_computed.json
 cv*_preview.png
 
 # CVs locaux spécifiques (Intermarché, Créateurs, etc.)
