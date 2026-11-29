@@ -144,6 +144,11 @@ def build_version(lang: str):
     with open(yaml_file, "r", encoding="utf-8") as f:
         cv_data = yaml.safe_load(f)
 
+    # Injection optionnelle du numéro via variable d'environnement / secret CI
+    env_phone = os.getenv("CV_PHONE")
+    if env_phone and "profile" in cv_data:
+        cv_data["profile"]["phone"] = env_phone
+
     # Récupération des projets avec les surcharges propres à la langue
     github_projects = fetch_github_projects(cv_data)
     cv_data["github_projects"] = github_projects

@@ -18,6 +18,7 @@ cv*_preview.png
 data/local/
 dist/
 scripts/build_custom_cv.py
+candidatures/
 
 # Optionnel : si tu souhaites versionner les PDF compilés sur Git, commente les lignes ci-dessous
 # cv*.pdf

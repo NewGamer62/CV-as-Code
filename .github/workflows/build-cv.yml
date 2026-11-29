@@ -40,6 +40,7 @@ jobs:
           # Si un PAT_GITHUB est configuré dans les secrets, il est utilisé (accès repos privés).
           # Sinon, fallback sur le GITHUB_TOKEN par défaut du runner.
           PAT_GITHUB: ${{ secrets.PAT_GITHUB || secrets.GITHUB_TOKEN }}
+          CV_PHONE: ${{ secrets.CV_PHONE }}
         run: python scripts/sync_and_build.py
 
       - name: 📤 Sauvegarder les PDF en tant qu'Artifacts
